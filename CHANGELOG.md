@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026.12.2
+
+- Updated deepseek/deepseek-v4.1-flash-1017
+
 ## 2026.11.25
 
 - Updated meta/muse-ember
