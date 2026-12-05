@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026.12.5
+
+- Updated minimax/minimax-m3.1-flash
+
 ## 2026.12.2
 
 - Updated deepseek/deepseek-v4.1-flash-1017
