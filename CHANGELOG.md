@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026.12.12
+
+- Added openai/gpt-6.3-astra
+
 ## 2026.12.5
 
 - Updated minimax/minimax-m3.1-flash

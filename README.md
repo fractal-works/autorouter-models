@@ -35,6 +35,7 @@ USD per million tokens, input / output. "On a plan" is AutoRouter's assumed pric
 | Gemini 4 Neon | Google | 1M | — | — | — |
 | GLM 5.3 | Z.ai | 1.05M | — | — | — |
 | GLM 5.3 Flash | Z.ai | 1.05M | — | — | — |
+| GPT-6.3 Astra | OpenAI | 922K | — | — | — |
 | MiMo-V2.6-Flash | Xiaomi | 1.05M | — | — | — |
 | MiMo-V2.6-Pro | Xiaomi | 1.05M | — | — | — |
 | Muse Spark 1.3 | Meta | 1.05M | — | — | — |

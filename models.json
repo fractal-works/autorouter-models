@@ -677,6 +677,28 @@
       }
     },
     {
+      "id": "openai/gpt-6.3-astra",
+      "name": "GPT-6.3 Astra",
+      "vendor": "openai",
+      "maker": "OpenAI",
+      "role": null,
+      "contextWindow": 922000,
+      "maxOutput": 128000,
+      "modalities": {
+        "input": [
+          "audio",
+          "image",
+          "pdf",
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "price": null,
+      "subscription": null
+    },
+    {
       "id": "qwen/qwen4-max",
       "name": "Qwen4 Max",
       "vendor": "qwen",
