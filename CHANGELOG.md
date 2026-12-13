@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026.12.13
+
+- Updated deepseek/deepseek-v4.1-flash-1017
+
 ## 2026.12.12
 
 - Added openai/gpt-6.3-astra
