@@ -163,7 +163,7 @@
       "maker": "DeepSeek",
       "role": "Bounded, well-specified code changes that are easy to verify.",
       "contextWindow": 1048576,
-      "maxOutput": 393216,
+      "maxOutput": 384000,
       "modalities": {
         "input": [
           "image",
@@ -183,7 +183,7 @@
       "maker": "Google",
       "role": "Earlier Gemini 4 model, kept alongside Carbon and Hydrogen.",
       "contextWindow": 1048576,
-      "maxOutput": 32768,
+      "maxOutput": 65536,
       "modalities": {
         "input": [
           "audio",
@@ -333,7 +333,7 @@
       "maker": "Meta",
       "role": "Meta's open-weight Muse, served through Ramp.",
       "contextWindow": 1048544,
-      "maxOutput": 131072,
+      "maxOutput": 262144,
       "modalities": {
         "input": [
           "audio",

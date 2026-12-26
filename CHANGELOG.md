@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026.12.26
+
+- Updated deepseek/deepseek-v4.1-flash-1017
+- Updated google/gemini-4-argon
+- Updated meta/muse-spark-open
+
 ## 2026.12.25
 
 - Updated google/gemini-4-carbon
