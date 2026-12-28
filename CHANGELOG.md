@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026.12.28
+
+- Updated deepseek/deepseek-v4.1-flash-1017
+- Updated meta/muse-spark-open
+
 ## 2026.12.26
 
 - Updated deepseek/deepseek-v4.1-flash-1017

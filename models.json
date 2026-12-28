@@ -163,7 +163,7 @@
       "maker": "DeepSeek",
       "role": "Bounded, well-specified code changes that are easy to verify.",
       "contextWindow": 1048576,
-      "maxOutput": 384000,
+      "maxOutput": 393216,
       "modalities": {
         "input": [
           "image",
@@ -333,7 +333,7 @@
       "maker": "Meta",
       "role": "Meta's open-weight Muse, served through Ramp.",
       "contextWindow": 1048544,
-      "maxOutput": 262144,
+      "maxOutput": 131072,
       "modalities": {
         "input": [
           "audio",
