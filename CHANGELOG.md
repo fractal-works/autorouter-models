@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026.12.29
+
+- Updated deepseek/deepseek-v4.1-flash-1017
+
 ## 2026.12.28
 
 - Updated deepseek/deepseek-v4.1-flash-1017
