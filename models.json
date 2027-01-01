@@ -118,6 +118,27 @@
       }
     },
     {
+      "id": "anthropic/claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "vendor": "anthropic",
+      "maker": "Anthropic",
+      "role": null,
+      "contextWindow": 1000000,
+      "maxOutput": 128000,
+      "modalities": {
+        "input": [
+          "image",
+          "pdf",
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "price": null,
+      "subscription": null
+    },
+    {
       "id": "anthropic/claude-sonnet-5-5",
       "name": "Claude Sonnet 5.5",
       "vendor": "anthropic",
@@ -155,6 +176,27 @@
         "cachedInput": 0.001689,
         "output": 0.1689
       }
+    },
+    {
+      "id": "anthropic/claude-sonnet-5-6",
+      "name": "Claude Sonnet 5.6",
+      "vendor": "anthropic",
+      "maker": "Anthropic",
+      "role": null,
+      "contextWindow": 1000000,
+      "maxOutput": 128000,
+      "modalities": {
+        "input": [
+          "image",
+          "pdf",
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "price": null,
+      "subscription": null
     },
     {
       "id": "deepseek/deepseek-v4.1-flash-1017",

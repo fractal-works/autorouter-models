@@ -28,6 +28,8 @@ USD per million tokens, input / output. "On a plan" is AutoRouter's assumed pric
 | GPT-6 Luna | OpenAI | 1.05M | $0.1 / $0.5 | $0.00962 / $0.0481 | 10.4x* |
 | Muse Ember | Meta | 1.05M | $0.1 / $0.5 | — | — |
 | Claude Haiku 5.5 | Anthropic | 1M | — | — | — |
+| Claude Opus 5.6 | Anthropic | 1M | — | — | — |
+| Claude Sonnet 5.6 | Anthropic | 1M | — | — | — |
 | Crouton Alpha | Unnamed | — | — | — | — |
 | DeepSeek V4.1 Flash 1017 | DeepSeek | 1.05M | — | — | — |
 | Gemini 4 Argon | Google | 1.05M | — | — | — |

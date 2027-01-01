@@ -1,5 +1,10 @@
 # Changelog
 
+## 2027.1.1
+
+- Added anthropic/claude-opus-5-6
+- Added anthropic/claude-sonnet-5-6
+
 ## 2026.12.29
 
 - Updated deepseek/deepseek-v4.1-flash-1017
